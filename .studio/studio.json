@@ -1,0 +1,42 @@
+{
+  "base": "main",
+  "overnight": {
+    "slots": 2
+  },
+  "setup": [],
+  "shared": [],
+  "locked": [],
+  "never": [],
+  "screens": {
+    "shell": {
+      "label": "Shared shell",
+      "note": "Hosting and the kit. One task at a time.",
+      "paths": [
+        "CNAME",
+        ".github/**",
+        ".studio/**",
+        ".claude/**",
+        "CLAUDE.md",
+        "README.md",
+        ".gitignore"
+      ]
+    },
+    "site": {
+      "label": "Website",
+      "paths": [
+        "index.html",
+        "css/**",
+        "js/**",
+        "images/**",
+        "videos/**"
+      ]
+    }
+  },
+  "tests": [],
+  "checks": [
+    {
+      "name": "syntax",
+      "run": "node --check js/main.js"
+    }
+  ]
+}
